@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="players_title">Jogadores</string>
+    <string name="players_loading_message">Carregando jogadores...</string>
+    <string name="players_empty_message">Nenhum jogador encontrado</string>
+    <string name="players_error_generic_title">Não foi possível carregar os jogadores</string>
+    <string name="players_error_generic_message">Tente novamente.</string>
+    <string name="players_error_offline_title">Sem conexão. Verifique sua internet e tente novamente.</string>
+    <string name="players_full_name">%1$s %2$s</string>
+    <string name="players_team_fallback">Sem time associado</string>
+    <string name="players_item_description_with_team">%1$s %2$s, time %3$s</string>
+    <string name="players_item_description_without_team">%1$s %2$s, sem time associado</string>
+    <string name="players_pagination_loading_message">Carregando mais jogadores</string>
+    <string name="players_pagination_error_network">Sem conexão.</string>
+    <string name="players_pagination_error_generic">Não foi possível carregar mais jogadores.</string>
+    <string name="players_pagination_retry_label">Tentar de novo</string>
+</resources>
