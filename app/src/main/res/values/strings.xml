@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">TgLab</string>
+    <string name="main_nav_home_label">Home</string>
+    <string name="main_nav_players_label">Jogadores</string>
 </resources>
