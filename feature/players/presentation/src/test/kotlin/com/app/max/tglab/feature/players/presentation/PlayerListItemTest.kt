@@ -24,7 +24,7 @@ class PlayerListItemTest {
             PlayerListItem(player = playerWithoutTeam)
         }
 
-        composeTestRule.onNodeWithText("Sem time associado").assertExists()
+        composeTestRule.onNodeWithText("Sem time associado", useUnmergedTree = true).assertExists()
     }
 
     @Test

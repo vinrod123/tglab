@@ -5,8 +5,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
 
 @Composable
 fun PlayerListItem(
@@ -27,7 +27,7 @@ fun PlayerListItem(
             stringResource(R.string.players_item_description_without_team, player.firstName, player.lastName)
         }
     ListItem(
-        modifier = modifier.semantics(mergeDescendants = true) { contentDescription = combinedDescription },
+        modifier = modifier.clearAndSetSemantics { contentDescription = combinedDescription },
         headlineContent = {
             Text(
                 text = stringResource(R.string.players_full_name, player.firstName, player.lastName),
